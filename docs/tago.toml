@@ -1,0 +1,10 @@
+title       = "physicsforums"
+baseURL     = "https://physicsforums-cli.tamnd.com/"
+description = "Browse PhysicsForums.com discussion threads."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/physicsforums-cli"
